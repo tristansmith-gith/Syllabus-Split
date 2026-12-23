@@ -47,7 +47,7 @@ A “Command Line Interface” is an app that lets you communicate with your com
 
 1. Press Cmd + Space to bring up the Spotlight Search.
 2. Type “Terminal” to find the app.
-3. Press Enter to launch the terminal.
+3. Press Return to launch the terminal.
 
 **On Linux:**
 
@@ -66,7 +66,7 @@ If you are on a Windows device, it may look a little different.
 
 ### Step 2.2: Install Python.
 
-First, let’s check if you have Python installed already. Copy this command and paste it into your PowerShell / Terminal, and then press Enter:
+First, let’s check if you have Python installed already. Copy this command and paste it into your PowerShell / Terminal, and then press Enter/Return:
 
 **On Windows:**
 
@@ -97,7 +97,7 @@ Then, repeat this step to check that it installed correctly.
 
 ### Step 2.3: Install PyMuPDF.
 
-First, let’s check if you have PyMuPDF installed already. Copy this command and paste it into your PowerShell / Terminal, and then press Enter:
+First, let’s check if you have PyMuPDF installed already. Copy this command and paste it into your PowerShell / Terminal, and then press Enter/Return:
 
 **On Windows:**
 
@@ -128,7 +128,7 @@ Required-by: pymupdf4llm, pymupdf_layout
 
 If you see something like that, move on to the next step.
 
-If you don’t, then you will need to install PyMuPDF. Copy this command and paste it into your PowerShell / Terminal, and then press Enter:
+If you don’t, then you will need to install PyMuPDF. Copy this command and paste it into your PowerShell / Terminal, and then press Enter/Return:
 
 **On Windows:**
 
@@ -150,7 +150,13 @@ Click this link to go to GitHub, an online storage system for coding projects: [
 
 Once you are there, press the green `Code` button. Then press “Download Zip”. This will download the NYLT Syllabus Splitter program to your device.
 
-Once its finished downloading, find it in your File Explorer / Finder, and choose “Extract All” on Windows, or double-click it on macOS to extract the files. This will make the NYLT Syllabus Splitter program usable.
+### Step 2.5: Extract the NYLT Syllabus Splitter Program.
+
+Now we need to make the NYLT Syllabus Splitter Program usable. This is done through a process called “Extraction”. To do this, follow these steps:
+
+1. Once the NYLT Syllabus Splitter program is finished downloading, find it in your File Explorer / Finder. It should be called `Syllabus-Split-main.zip`, and will likely be in your `Downloads` folder.
+2. Right click it and choose “Extract All” on Windows, or double-click it on macOS to extract the files.
+    - This will create a folder called `Syllabus-Split-main` in the same place where `Syllabus-Split-main.zip` is stored in. **That new folder is where a usable version** of the NYLT Syllabus Splitter program **is stored**.
 
 ## 3. Using the program
 
@@ -170,7 +176,7 @@ If not, reopen your PowerShell / Terminal if you closed it.
 
 1. Press Cmd + Space to bring up the Spotlight Search.
 2. Type “Terminal” to find the app.
-3. Press Enter to launch the terminal.
+3. Press Return to launch the terminal.
 
 **On Linux:**
 
@@ -182,12 +188,14 @@ If not, reopen your PowerShell / Terminal if you closed it.
 
 In your Command Line Interface, you need to navigate to the file in order to run it. To do this, follow these steps:
 
-1. Locate the folder that contains the`split.py` file that you downloaded.
-    - For example, if it’s saved in your Downloads folder, then the folder containing it is Downloads.
-2. Type `cd`  (make sure to include a space after `cd`, but don't press Enter yet). Then drag the folder containing `split.py` into the PowerShell / Terminal window. Your computer will automatically fill in the folder's location. Then press Enter.
+1. Locate the folder that contains the usable version of the NYLT Syllabus Splitter program.
+    - It should be called `Syllabus-Split-main`.
+2. In your Command Line Interface, type `cd` , but don’t press Enter/Return yet.
+    - **IMPORTANT:** Make sure to include a space after `cd`.
+3. Then drag the `Syllabus-Split-main` folder containing `split.py` into the PowerShell / Terminal window. Then press Enter/Return.
     - If drag-and-drop does not work, you will need to type the folder’s full path. Put quotation marks around any folder names containing spaces. Make it sure it looks like the example below.
 
-> **For example:** If you saved `split.py` in a folder called `Example Folder` on your Desktop, the command might look something like this:
+> **For example:** If you extracted the usable program in a folder called `Example Folder` on your Desktop, the command might look something like this:
 > 
 > 
 > **On Windows:**
@@ -205,7 +213,7 @@ In your Command Line Interface, you need to navigate to the file in order to run
 
 ### Step 3.3: Launch the NYLT Syllabus Splitter program.
 
-To tell Python to run the program, copy this command and paste it into your PowerShell / Terminal, and then press Enter:
+To tell Python to run the program, copy this command and paste it into your PowerShell / Terminal, and then press Enter/Return:
 
 **On Windows:**
 
@@ -254,7 +262,7 @@ Once you’re done, you should see something like this in the text box:
 
 Now, press “Split!”. This will run the program and save its results to the specified folder. The progress bar will let you know when it’s done.
 
-Then you can go into the destination folder and the separated syllabus will be there.
+Then you can go into the destination folder, and the separated syllabus will be there.
 
 # Troubleshooting
 
